@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the dataset and link to the report."
+type: dataset
+title: "State of AI 2026: Europe Edition — ALTI and EACI"
+authors:
+  - family-names: Piszczek
+    given-names: Michał
+version: "1.0"
+date-released: 2026-12-21
+url: "https://piszczek.pl/blog/state-of-ai-2026-europe"
